@@ -1,0 +1,14 @@
+# AirLLM-AMD Requirements
+
+# Core dependencies
+torch>=2.0.0
+transformers>=4.30.0
+numpy>=1.20.0
+accelerate>=0.20.0
+
+# AMD GPU support (DirectML)
+onnxruntime-directml>=1.15.0
+optimum[onnxruntime]>=1.12.0
+
+# Optional: Faster quantization
+# numba>=0.57.0
